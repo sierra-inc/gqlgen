@@ -19,5 +19,6 @@
         "typescript": "^5.9.3",
         "urql": "^5.0.1",
         "vitest": "^4.0.18"
-    }
+    },
+    "packageManager": "npm@11.10.0"
 }
